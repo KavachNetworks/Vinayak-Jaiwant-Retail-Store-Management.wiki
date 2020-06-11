@@ -1,4 +1,3 @@
-# Use Case Diagram
 ![Use Case Diagram](https://github.com/KavachNetworks/Vinayak-Jaiwant-Retail-Store-Management/blob/master/img/UseCase.jpg?raw=true)
 
 ## Actors in the diagram:
