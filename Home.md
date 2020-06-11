@@ -14,3 +14,5 @@ As mentioned in **README**, the repository contains the following diagrams:
 * Class Diagram
 * Entity-Relationship Diagram
 * Sequence Diagram
+
+Please refer to the sidebar for more details regarding the above diagrams.
