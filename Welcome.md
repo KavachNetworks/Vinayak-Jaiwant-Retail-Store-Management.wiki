@@ -1,4 +1,3 @@
-# Welcome to the Retail-Store-Management-System wiki!
 ### What is a **Retail Store Management System**?
 
 _A retail management system (RMS) is a platform that combines several useful tools to aid in running a retail store or chain, such as inventory management, point of sale (POS), and customer relationship management (CRM)._
