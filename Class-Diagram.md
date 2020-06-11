@@ -1,4 +1,5 @@
 ![class diagram](https://github.com/KavachNetworks/Vinayak-Jaiwant-Retail-Store-Management/blob/master/img/class.jpg?raw=true)
+
 In the class diagram, we have the following classes :
 * Goods
 * Supplier
